@@ -79,9 +79,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Ckotlin%2Cts%2Cwasm%2Creact%2Cvue%2Csvelte%2Cdocker%2Cpostgres%2Clinux%2Cneovim&theme=dark&perline=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Ckotlin%2Cts%2Cwasm%2Creact%2Cvue%2Csvelte%2Cdocker%2Cpostgres%2Clinux%2Cneovim&theme=light&perline=12" />
-    <img src="https://skillicons.dev/icons?i=rust%2Cgo%2Ckotlin%2Cts%2Cwasm%2Creact%2Cvue%2Csvelte%2Cdocker%2Cpostgres%2Clinux%2Cneovim&theme=dark&perline=12" alt="Tech Stack" height="40" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" alt="Tech Stack" height="40" />
   </picture>
 </div>
 
