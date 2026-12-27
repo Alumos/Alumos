@@ -52,3 +52,9 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Purge jsDelivr CDN cache for updated SVGs
+        run: |
+          for file in stats-dark.svg stats-light.svg langs-dark.svg langs-light.svg github-snake-dark.svg github-snake-light.svg; do
+            curl -sf "https://purge.jsdelivr.net/gh/${{ github.repository }}@output/${file}" > /dev/null || true
+          done

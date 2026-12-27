@@ -45,15 +45,15 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alumos/Alumos/output/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alumos/Alumos/output/stats-light.svg" />
-    <img alt="Alumos GitHub Stats" src="https://raw.githubusercontent.com/Alumos/Alumos/output/stats-dark.svg" height="190" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/stats-light.svg" />
+    <img alt="Alumos GitHub Stats" src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/stats-dark.svg" height="190" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alumos/Alumos/output/langs-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alumos/Alumos/output/langs-light.svg" />
-    <img alt="Alumos Top Languages" src="https://raw.githubusercontent.com/Alumos/Alumos/output/langs-dark.svg" height="190" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/langs-light.svg" />
+    <img alt="Alumos Top Languages" src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/langs-dark.svg" height="190" />
   </picture>
 </div>
 
@@ -61,9 +61,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alumos/Alumos/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alumos/Alumos/output/github-snake-light.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Alumos/Alumos/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/github-snake-light.svg" />
+    <img alt="GitHub Contribution Snake" src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -79,9 +79,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,go,kotlin,ts,wasm,react,vue,svelte,docker,postgres,linux,neovim&theme=dark&perline=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,go,kotlin,ts,wasm,react,vue,svelte,docker,postgres,linux,neovim&theme=light&perline=12" />
-    <img src="https://skillicons.dev/icons?i=rust,go,kotlin,ts,wasm,react,vue,svelte,docker,postgres,linux,neovim&theme=dark&perline=12" alt="Tech Stack" height="42" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Ckotlin%2Cts%2Cwasm%2Creact%2Cvue%2Csvelte%2Cdocker%2Cpostgres%2Clinux%2Cneovim&theme=dark&perline=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Ckotlin%2Cts%2Cwasm%2Creact%2Cvue%2Csvelte%2Cdocker%2Cpostgres%2Clinux%2Cneovim&theme=light&perline=12" />
+    <img src="https://skillicons.dev/icons?i=rust%2Cgo%2Ckotlin%2Cts%2Cwasm%2Creact%2Cvue%2Csvelte%2Cdocker%2Cpostgres%2Clinux%2Cneovim&theme=dark&perline=12" alt="Tech Stack" height="40" />
   </picture>
 </div>
 
