@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://blog.alumos.cn" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Hi there, I'm Alumos" src="./assets/hero-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/hero-light.svg" />
+      <img alt="Hi there, I'm Alumos" src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -19,17 +19,17 @@
 <div align="center">
   <a href="https://github.com/Alumos">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/badge-github-light.svg" />
-      <img src="./assets/badge-github-dark.svg" alt="GitHub @Alumos" height="32" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/badge-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/badge-github-light.svg" />
+      <img src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/badge-github-dark.svg" alt="GitHub @Alumos" height="32" />
     </picture>
   </a>
   &nbsp;
   <a href="https://blog.alumos.cn" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-blog-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/badge-blog-light.svg" />
-      <img src="./assets/badge-blog-dark.svg" alt="Blog blog.alumos.cn" height="32" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/badge-blog-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/badge-blog-light.svg" />
+      <img src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/badge-blog-dark.svg" alt="Blog blog.alumos.cn" height="32" />
     </picture>
   </a>
 </div>
@@ -69,9 +69,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/divider-light.svg" />
+    <img alt="" src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/divider-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -79,9 +79,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" alt="Tech Stack" height="40" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/stack-light.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/stack-dark.svg" alt="Tech Stack" height="40" />
   </picture>
 </div>
 
@@ -102,9 +102,9 @@ Markdown        0 hrs 49 mins        ▓░░░░░░░░░░░░░�
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/divider-light.svg" />
+    <img alt="" src="https://cdn.jsdelivr.net/gh/Alumos/Alumos@main/assets/divider-dark.svg" width="100%" />
   </picture>
 </div>
 
