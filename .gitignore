@@ -1,0 +1,6 @@
+.DS_Store
+.agent/
+dist/
+preview/
+SETUP.md
+node_modules/

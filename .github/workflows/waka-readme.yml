@@ -1,0 +1,43 @@
+name: WakaTime Weekly Stats
+
+on:
+  schedule:
+    # Run daily at 00:30 UTC (08:30 Asia/Shanghai)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-wakatime:
+    name: Update README with WakaTime stats
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check WakaTime API Key
+        id: check_secret
+        env:
+          HAS_KEY: ${{ secrets.WAKATIME_API_KEY != '' }}
+        run: |
+          if [ "$HAS_KEY" != "true" ]; then
+            echo "WAKATIME_API_KEY secret is not configured yet. Skipping update."
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.check_secret.outputs.configured == 'true'
+        uses: actions/checkout@v4
+
+      - name: Update README with WakaTime stats
+        if: steps.check_secret.outputs.configured == 'true'
+        uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: "true"
+          TIME_RANGE: "last_7_days"
+          LANG_COUNT: "6"
+          SHOW_TIME: "true"
+          SHOW_TOTAL: "true"
