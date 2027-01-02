@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="195" viewBox="0 0 360 195" role="img" aria-labelledby="langs-title">
+  <title id="langs-title">Alumos Top Languages</title>
+  <defs>
+    <linearGradient id="langBg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5FAFF"/>
+      <stop offset="100%" stop-color="#F4F7FC"/>
+    </linearGradient>
+    <linearGradient id="langAccent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D982A9" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#3B82C4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6B86C4" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .heading { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", sans-serif; fill: #3B82C4; letter-spacing: 0.35px; }
+    .sub { font: 500 10.5px "Hiragino Mincho ProN", "Noto Serif JP", Georgia, serif; fill: #697D96; letter-spacing: 1.2px; }
+    .center-main { font: 600 11.5px "Hiragino Mincho ProN", "Noto Serif JP", Georgia, serif; fill: #243447; letter-spacing: 1px; }
+    .center-sub { font: 500 8.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #697D96; letter-spacing: 0.9px; }
+    .lang-name { font: 500 11.8px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", sans-serif; fill: #243447; }
+    .lang-pct { font: 600 11.4px ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, monospace; fill: #697D96; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="358.5" height="193.5" rx="14" fill="url(#langBg-light)" stroke="#D8E7F5" stroke-width="1.2"/>
+  <rect x="22" y="1" width="108" height="2.2" rx="1.1" fill="url(#langAccent-light)"/>
+
+  <text x="22" y="33" class="heading">Top Languages</text>
+  <text x="336" y="32" text-anchor="end" class="sub">Repos</text>
+  <line x1="22" y1="43" x2="336" y2="43" stroke="#D8E7F5" stroke-width="1" opacity="0.85"/>
+
+  <g>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#E4EFF9" stroke-width="11.5"/>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#4A8FD1" stroke-width="11.5" stroke-dasharray="80.15 190.02" stroke-dashoffset="0.00" stroke-linecap="butt" transform="rotate(-90 80 117)"/>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#DF8CB3" stroke-width="11.5" stroke-dasharray="73.94 196.23" stroke-dashoffset="-82.15" stroke-linecap="butt" transform="rotate(-90 80 117)"/>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#738FD4" stroke-width="11.5" stroke-dasharray="38.94 231.24" stroke-dashoffset="-158.10" stroke-linecap="butt" transform="rotate(-90 80 117)"/>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#5CB5AA" stroke-width="11.5" stroke-dasharray="27.36 242.82" stroke-dashoffset="-199.03" stroke-linecap="butt" transform="rotate(-90 80 117)"/>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#9985C9" stroke-width="11.5" stroke-dasharray="23.13 247.05" stroke-dashoffset="-228.39" stroke-linecap="butt" transform="rotate(-90 80 117)"/>
+    <circle cx="80" cy="117" r="43" fill="none" stroke="#8DA2BA" stroke-width="11.5" stroke-dasharray="14.66 255.52" stroke-dashoffset="-253.52" stroke-linecap="butt" transform="rotate(-90 80 117)"/>
+    <text x="80" y="116" text-anchor="middle" class="center-main">TOP</text>
+    <text x="80" y="130" text-anchor="middle" class="center-sub">LANGS</text>
+  </g>
+
+  
+    <g transform="translate(154, 70)">
+      <circle cx="5" cy="-4" r="4" fill="#4A8FD1"/>
+      <text x="16" y="0" class="lang-name">Rust</text>
+      <text x="182" y="0" text-anchor="end" class="lang-pct">29.1%</text>
+    </g>
+    <g transform="translate(154, 90)">
+      <circle cx="5" cy="-4" r="4" fill="#DF8CB3"/>
+      <text x="16" y="0" class="lang-name">TypeScript</text>
+      <text x="182" y="0" text-anchor="end" class="lang-pct">26.9%</text>
+    </g>
+    <g transform="translate(154, 110)">
+      <circle cx="5" cy="-4" r="4" fill="#738FD4"/>
+      <text x="16" y="0" class="lang-name">Vue</text>
+      <text x="182" y="0" text-anchor="end" class="lang-pct">14.5%</text>
+    </g>
+    <g transform="translate(154, 130)">
+      <circle cx="5" cy="-4" r="4" fill="#5CB5AA"/>
+      <text x="16" y="0" class="lang-name">Go</text>
+      <text x="182" y="0" text-anchor="end" class="lang-pct">10.4%</text>
+    </g>
+    <g transform="translate(154, 150)">
+      <circle cx="5" cy="-4" r="4" fill="#9985C9"/>
+      <text x="16" y="0" class="lang-name">Kotlin</text>
+      <text x="182" y="0" text-anchor="end" class="lang-pct">8.9%</text>
+    </g>
+    <g transform="translate(154, 170)">
+      <circle cx="5" cy="-4" r="4" fill="#8DA2BA"/>
+      <text x="16" y="0" class="lang-name">JavaScript</text>
+      <text x="182" y="0" text-anchor="end" class="lang-pct">5.9%</text>
+    </g>
+</svg>
